@@ -1,0 +1,40 @@
+<p align="center"><img src="assets/open-skills.jpg" alt="The Worker Bee açık skill'leri: bir video, bir skill" width="100%"></p>
+
+# The Worker Bee: açık skill'ler
+
+[English](README.md) · **Türkçe**
+
+[The Worker Bee](https://www.youtube.com/@the-workerbee), internetten para kazanma yollarına bakan ve bunları gerçek rakamlarla sınayan bir YouTube kanalı. Her video burada bir skill bırakır: o videonun konusunun çalışma yöntemi, Claude ile kendi fikrinde uygulayabileceğin biçimde yazılmış halde.
+
+Skill'ler ücretsiz ve açık kaynaktır. Yalnızca yöntem içerirler; kanalın kendi görselleri, sesi ve verileri bu depoda yer almaz.
+
+## Skill'ler
+
+<a href="tr/001-yapay-zeka-dizi-kanali"><img src="assets/skill-001-ai-drama-channel.jpg" alt="Skill 001: yapay zekâ dizi kanalı, gerçeklik kontrolünden yayına altı aşama" width="100%"></a>
+
+| # | Skill | Ne yapar | Dil |
+|---|---|---|---|
+| 001 | **yapay-zeka-dizi-kanali** | Yapay zekâ dizi ya da kısa film kanalını hazırlar: önce sıradan kanalların ne kazandığını kontrol eder, sonra hiçbir video üretilmeden dizi kitabını, referans setini ve fiyatlanmış çekim listesini kurar; yayın ve politika kontrol listesiyle biter | [Türkçe](tr/001-yapay-zeka-dizi-kanali) · [English](en/001-ai-drama-channel) |
+
+### Skill 001'in videosu
+
+<a href="https://youtu.be/E_URs6mV_GM"><img src="assets/video-001-cover-tr.jpg" alt="YouTube'da izle: 134 Yapay Zekâ Dizi Kanalı Gerçekte Ne Kazanıyor" width="480"></a>
+
+▶ [**134 Yapay Zekâ Dizi Kanalı Gerçekte Ne Kazanıyor**](https://youtu.be/E_URs6mV_GM), [The Worker Bee](https://www.youtube.com/@the-workerbee) kanalında (Türkçe ses ve altyazı seçilebilir). Video ne bulunduğunu gösterir; skill aynı işi kendin nasıl yapacağını anlatır.
+
+## Bir skill nasıl kullanılır
+
+Skill'ler dil klasörlerinin altındadır (`en/`, `tr/`). Her skill klasörü kendi başına eksiksizdir: yöntemi içeren bir `SKILL.md` ve onun andığı referans dosyaları.
+
+- **Claude uygulamaları:** klasörü zip'le ve ayarlardan skill olarak ekle, ya da `SKILL.md` dosyasını açıp bir sohbete yapıştır.
+- **Claude Code:** klasörü projenin `.claude/skills/` dizinine kopyala.
+
+Sonra ne istediğini söyle, örneğin: *"Yapay zekâ dizi kanalı açmak istiyorum. Önce gerçeklik kontrolünü yap."*
+
+## Arkasında kim var
+
+Ali Tutku, [Winvestour](https://www.winvestour.com) kurucusu. Ürünleri yapay zekâ ajanlarından oluşan bir ekiple geliştiriyorum; The Worker Bee de işin nasıl yapıldığını gösterdiğim yer.
+
+## Lisans
+
+MIT. Bir skill sana zaman kazandırdıysa, bir yıldız arıyı çalıştırmaya devam ettirir.

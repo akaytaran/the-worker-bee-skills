@@ -1,0 +1,40 @@
+<p align="center"><img src="assets/open-skills.jpg" alt="Open skills from The Worker Bee: one video, one skill" width="100%"></p>
+
+# The Worker Bee: open skills
+
+**English** · [Türkçe](README.tr.md)
+
+[The Worker Bee](https://www.youtube.com/@the-workerbee) is a YouTube channel that looks at ways to earn online and checks them against real numbers. Each video leaves a skill here: the working method for that video's topic, written so you can run it on your own idea with Claude.
+
+The skills are free and open source. They contain methods only; the channel's own artwork, voice and data are not part of this repository.
+
+## Skills
+
+<a href="en/001-ai-drama-channel"><img src="assets/skill-001-ai-drama-channel.jpg" alt="Skill 001: AI drama channel, six stages from reality check to publishing" width="100%"></a>
+
+| # | Skill | What it does | Language |
+|---|---|---|---|
+| 001 | **ai-drama-channel** | Prepares an AI drama or short-film channel: checks what typical channels earn, then builds the series bible, the reference set and a priced shot list before any video is generated, and ends with a publishing and policy checklist | [English](en/001-ai-drama-channel) · [Türkçe](tr/001-yapay-zeka-dizi-kanali) |
+
+### The video behind skill 001
+
+<a href="https://youtu.be/E_URs6mV_GM"><img src="assets/video-001-cover.jpg" alt="Watch on YouTube: What 134 AI Drama Channels Actually Earn" width="480"></a>
+
+▶ [**What 134 AI Drama Channels Actually Earn**](https://youtu.be/E_URs6mV_GM) on [The Worker Bee](https://www.youtube.com/@the-workerbee). The video shows what was found; the skill holds how to do it yourself.
+
+## Using a skill
+
+Skills live under a language folder (`en/`, `tr/`). Each skill folder is self-contained: a `SKILL.md` with the method, plus the reference files it mentions.
+
+- **Claude apps:** zip the folder and add it as a skill in your settings, or open `SKILL.md` and paste it into a conversation.
+- **Claude Code:** copy the folder into your project's `.claude/skills/` directory.
+
+Then ask for what you want, for example: *"I want to start an AI drama channel. Run the reality check first."*
+
+## Who is behind this
+
+Ali Tutku, founder of [Winvestour](https://www.winvestour.com). I build products with a team of AI agents, and The Worker Bee is where I show the working.
+
+## Licence
+
+MIT. If a skill saves you time, a star keeps the bee working.
