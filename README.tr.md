@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/open-skills.jpg" alt="The Worker Bee açık skill'leri: bir video, bir skill" width="100%"></p>
+<p align="center"><img src="assets/open-skills-tr.jpg" alt="The Worker Bee açık skill'leri: bir video, bir skill" width="100%"></p>
 
 # The Worker Bee: açık skill'ler
 
@@ -10,7 +10,7 @@ Skill'ler ücretsiz ve açık kaynaktır. Yalnızca yöntem içerirler; kanalın
 
 ## Skill'ler
 
-<a href="tr/001-yapay-zeka-dizi-kanali"><img src="assets/skill-001-ai-drama-channel.jpg" alt="Skill 001: yapay zekâ dizi kanalı, gerçeklik kontrolünden yayına altı aşama" width="100%"></a>
+<a href="tr/001-yapay-zeka-dizi-kanali"><img src="assets/skill-001-ai-drama-channel-tr.jpg" alt="Skill 001: yapay zekâ dizi kanalı, gerçeklik kontrolünden yayına altı aşama" width="100%"></a>
 
 | # | Skill | Ne yapar | Dil |
 |---|---|---|---|
