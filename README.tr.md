@@ -44,6 +44,8 @@ Sonra ne istediğini söyle, örneğin: *"Yapay zekâ dizi kanalı açmak istiyo
 
 Ali Tutku, [Winvestour](https://www.winvestour.com) kurucusu. Ürünleri yapay zekâ ajanlarından oluşan bir ekiple geliştiriyorum; The Worker Bee de işin nasıl yapıldığını gösterdiğim yer.
 
+Takip et: [YouTube](https://www.youtube.com/@the-workerbee) · [X](https://x.com/the_workerbee) · [Instagram](https://instagram.com/alikaytaran)
+
 ## Lisans
 
 MIT. Bir skill sana zaman kazandırdıysa, bir yıldız arıyı çalıştırmaya devam ettirir.
