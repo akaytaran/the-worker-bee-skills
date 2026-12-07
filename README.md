@@ -12,7 +12,7 @@ The skills are free and open source. They contain methods only; the channel's ow
 
 <a href="en/002-profession-sim-game"><img src="assets/skill-002-comic-strip.jpg" alt="Skill 002 comic strip: turning a newspaper job into a game" width="100%"></a>
 
-<a href="en/001-ai-drama-channel"><img src="assets/skill-001-ai-drama-channel.jpg" alt="Skill 001: AI drama channel, six stages from reality check to publishing" width="100%"></a>
+<a href="en/001-ai-drama-channel"><img src="assets/skill-001-comic-strip.jpg" alt="Skill 001 comic strip: checking 134 AI drama channels before spending a cent" width="100%"></a>
 
 <a href="en/002-profession-sim-game"><img src="assets/skill-002-profession-sim-game-cover.png" alt="Skill 002 cover: profession sim game" width="150" align="left"></a>
 

@@ -12,7 +12,7 @@ Skill'ler ücretsiz ve açık kaynaktır. Yalnızca yöntem içerirler; kanalın
 
 <a href="tr/002-meslekten-simulasyon-oyunu"><img src="assets/skill-002-comic-strip-tr.jpg" alt="Skill 002 çizgi roman şeridi: gazetecilik mesleğini oyuna çevirmek" width="100%"></a>
 
-<a href="tr/001-yapay-zeka-dizi-kanali"><img src="assets/skill-001-ai-drama-channel-tr.jpg" alt="Skill 001: yapay zekâ dizi kanalı, gerçeklik kontrolünden yayına altı aşama" width="100%"></a>
+<a href="tr/001-yapay-zeka-dizi-kanali"><img src="assets/skill-001-comic-strip-tr.jpg" alt="Skill 001 çizgi roman şeridi: tek kuruş harcamadan önce 134 kanala bakmak" width="100%"></a>
 
 <a href="tr/002-meslekten-simulasyon-oyunu"><img src="assets/skill-002-profession-sim-game-cover-tr.png" alt="Skill 002 kapağı: meslek simülasyonu" width="150" align="left"></a>
 
