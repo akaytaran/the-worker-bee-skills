@@ -14,10 +14,21 @@ The skills are free and open source. They contain methods only; the channel's ow
 
 <a href="en/001-ai-drama-channel"><img src="assets/skill-001-ai-drama-channel.jpg" alt="Skill 001: AI drama channel, six stages from reality check to publishing" width="100%"></a>
 
-| | # | Skill | What it does | Language |
-|---|---|---|---|---|
-| <img src="assets/skill-002-profession-sim-game-cover.png" alt="Skill 002 cover: profession sim game" width="96"> | 002 | **profession-sim-game** | Turns a job you know from the inside into a first-person, hands-on simulation game with Claude and Unity: benchmark, interview and design document, pillars, building in tested playable phases, an asset licence table, and the demo and store-page checklist | [English](en/002-profession-sim-game) · [Türkçe](tr/002-meslekten-simulasyon-oyunu) |
-| <img src="assets/skill-001-ai-drama-channel-cover.png" alt="Skill 001 cover: AI drama channel" width="96"> | 001 | **ai-drama-channel** | Prepares an AI drama or short-film channel: checks what typical channels earn, then builds the series bible, the reference set and a priced shot list before any video is generated, and ends with a publishing and policy checklist | [English](en/001-ai-drama-channel) · [Türkçe](tr/001-yapay-zeka-dizi-kanali) |
+<a href="en/002-profession-sim-game"><img src="assets/skill-002-profession-sim-game-cover.png" alt="Skill 002 cover: profession sim game" width="150" align="left"></a>
+
+**002 · profession-sim-game**<br>
+Turns a job you know from the inside into a first-person, hands-on simulation game with Claude and Unity: benchmark, interview and design document, pillars, building in tested playable phases, an asset licence table, and the demo and store-page checklist<br>
+[English](en/002-profession-sim-game) · [Türkçe](tr/002-meslekten-simulasyon-oyunu)
+
+<br clear="left">
+
+<a href="en/001-ai-drama-channel"><img src="assets/skill-001-ai-drama-channel-cover.png" alt="Skill 001 cover: AI drama channel" width="150" align="left"></a>
+
+**001 · ai-drama-channel**<br>
+Prepares an AI drama or short-film channel: checks what typical channels earn, then builds the series bible, the reference set and a priced shot list before any video is generated, and ends with a publishing and policy checklist<br>
+[English](en/001-ai-drama-channel) · [Türkçe](tr/001-yapay-zeka-dizi-kanali)
+
+<br clear="left">
 
 ### The video behind skill 002
 
