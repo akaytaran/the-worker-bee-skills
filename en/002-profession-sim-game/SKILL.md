@@ -66,6 +66,8 @@ Use Unity (or the engine the person prefers) with Claude Code doing the programm
 - **Tests first where it counts.** Game rules (money, sales, reputation, saving and loading) live in plain classes with automated tests. Scenes and visuals are checked by playing.
 - **Every phase ends playable.** Build, start, play the new part. Write what was checked.
 - **An automatic player.** Once the day loop exists, add a test that plays many days unattended and reports where money and reputation end up. It finds balance problems before people do.
+- **Fun comes before realism.** Real numbers are the starting point, not the rule. A player who does everything right must be able to make a living in the first month; if the real job is harsher than that, soften it and mark the value **(D)**.
+- **A second model checks the first.** Have a second AI review anything the first one produced in bulk, above all translations and long texts, before it goes into the game.
 - **Languages from day one.** Keep all text in tables, never in code, so translation later is a data job.
 - **Keep the person in charge of taste.** Claude shows screenshots and short recordings; the person decides how it looks and feels.
 

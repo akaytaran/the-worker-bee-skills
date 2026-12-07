@@ -10,11 +10,20 @@ Skill'ler ücretsiz ve açık kaynaktır. Yalnızca yöntem içerirler; kanalın
 
 ## Skill'ler
 
+<a href="tr/002-meslekten-simulasyon-oyunu"><img src="assets/skill-002-profession-sim-game-tr.jpg" alt="Skill 002: meslekten simülasyon oyunu, ölçütten demoya altı aşama" width="100%"></a>
+
 <a href="tr/001-yapay-zeka-dizi-kanali"><img src="assets/skill-001-ai-drama-channel-tr.jpg" alt="Skill 001: yapay zekâ dizi kanalı, gerçeklik kontrolünden yayına altı aşama" width="100%"></a>
 
 | # | Skill | Ne yapar | Dil |
 |---|---|---|---|
+| 002 | **meslekten-simulasyon-oyunu** | İçinden bildiğin bir mesleği Claude ve Unity ile birinci şahıs, elle oynanan bir simülasyon oyununa çevirir: ölçüt oyun, söyleşi ve tasarım belgesi, ilkeler, testli ve oynanabilir aşamalarla yapım, varlık lisans tablosu, demo ve mağaza sayfası kontrol listesi | [Türkçe](tr/002-meslekten-simulasyon-oyunu) · [English](en/002-profession-sim-game) |
 | 001 | **yapay-zeka-dizi-kanali** | Yapay zekâ dizi ya da kısa film kanalını hazırlar: önce sıradan kanalların ne kazandığını kontrol eder, sonra hiçbir video üretilmeden dizi kitabını, referans setini ve fiyatlanmış çekim listesini kurar; yayın ve politika kontrol listesiyle biter | [Türkçe](tr/001-yapay-zeka-dizi-kanali) · [English](en/001-ai-drama-channel) |
+
+### Skill 002'nin videosu
+
+<a href="https://youtu.be/3EH7MvNWYb4"><img src="assets/video-002-cover-tr.jpg" alt="YouTube'da izle: Yapay zekâyla bir gazete simülasyonu yaptım" width="480"></a>
+
+▶ [**Yapay zekâyla bir gazete simülasyonu yaptım**](https://youtu.be/3EH7MvNWYb4), [The Worker Bee](https://www.youtube.com/@the-workerbee) kanalında (Türkçe ses ve altyazı seçilebilir). Video oyunu, hataları ve token faturasını gösterir; skill yöntemi anlatır.
 
 ### Skill 001'in videosu
 

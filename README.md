@@ -10,11 +10,20 @@ The skills are free and open source. They contain methods only; the channel's ow
 
 ## Skills
 
+<a href="en/002-profession-sim-game"><img src="assets/skill-002-profession-sim-game.jpg" alt="Skill 002: profession sim game, six stages from benchmark to demo" width="100%"></a>
+
 <a href="en/001-ai-drama-channel"><img src="assets/skill-001-ai-drama-channel.jpg" alt="Skill 001: AI drama channel, six stages from reality check to publishing" width="100%"></a>
 
 | # | Skill | What it does | Language |
 |---|---|---|---|
+| 002 | **profession-sim-game** | Turns a job you know from the inside into a first-person, hands-on simulation game with Claude and Unity: benchmark, interview and design document, pillars, building in tested playable phases, an asset licence table, and the demo and store-page checklist | [English](en/002-profession-sim-game) · [Türkçe](tr/002-meslekten-simulasyon-oyunu) |
 | 001 | **ai-drama-channel** | Prepares an AI drama or short-film channel: checks what typical channels earn, then builds the series bible, the reference set and a priced shot list before any video is generated, and ends with a publishing and policy checklist | [English](en/001-ai-drama-channel) · [Türkçe](tr/001-yapay-zeka-dizi-kanali) |
+
+### The video behind skill 002
+
+<a href="https://youtu.be/3EH7MvNWYb4"><img src="assets/video-002-cover.jpg" alt="Watch on YouTube: I Built a Newspaper Simulator With AI" width="480"></a>
+
+▶ [**I Built a Newspaper Simulator With AI**](https://youtu.be/3EH7MvNWYb4) on [The Worker Bee](https://www.youtube.com/@the-workerbee). The video shows the game, the mistakes and the token bill; the skill holds the method.
 
 ### The video behind skill 001
 

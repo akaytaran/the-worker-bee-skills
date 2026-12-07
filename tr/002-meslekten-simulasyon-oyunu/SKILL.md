@@ -66,6 +66,8 @@ Unity'yi (ya da kişinin tercih ettiği motoru) kullan; programlamayı Claude Co
 - **Önemli yerde önce test.** Oyunun kuralları (para, satış, itibar, kaydetme ve yükleme) otomatik testleri olan sade sınıflarda durur. Sahneler ve görüntü oynanarak denetlenir.
 - **Her aşama oynanabilir biter.** Derle, başlat, yeni kısmı oyna. Neyin denetlendiğini yaz.
 - **Otomatik oyuncu.** Gün döngüsü kurulunca, gözetimsiz çok gün oynayıp para ve itibarın nereye vardığını bildiren bir test ekle. Denge sorunlarını insanlardan önce bulur.
+- **Önce eğlence, sonra gerçekçilik.** Gerçek rakamlar başlangıç noktasıdır, kural değil. Her şeyi doğru yapan oyuncu ilk ayda geçinebilmelidir; gerçek iş bundan sertse yumuşat ve değeri **(D)** diye işaretle.
+- **İkinci model birinciyi denetler.** Birinci yapay zekânın toplu ürettiği her şeyi, özellikle çevirileri ve uzun metinleri, oyuna girmeden önce ikinci bir yapay zekâya kontrol ettir.
 - **İlk günden diller.** Bütün metinleri koda değil tablolara koy; çeviri sonradan bir veri işi olur.
 - **Zevk kişide kalsın.** Claude ekran görüntüleri ve kısa kayıtlar gösterir; neyin nasıl göründüğüne ve hissettirdiğine kişi karar verir.
 

@@ -4,4 +4,7 @@
 
 The method for turning a job you know from the inside into a first-person simulation game with Claude and Unity, from the design document to a playable demo. Start with [`SKILL.md`](SKILL.md).
 
-From the video on [The Worker Bee](https://www.youtube.com/@the-workerbee) (link added when it is published).
+From the video ▶ [I Built a Newspaper Simulator With AI](https://youtu.be/3EH7MvNWYb4) on [The Worker Bee](https://www.youtube.com/@the-workerbee).
+
+<a href="https://youtu.be/3EH7MvNWYb4"><img src="../../assets/video-002-cover.jpg" alt="Watch on YouTube" width="420"></a>
+
