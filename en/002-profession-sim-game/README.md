@@ -2,7 +2,7 @@
 
 # Skill 002 · profession-sim-game
 
-**English** · [Türkçe](../../tr/002-meslekten-simulasyon-oyunu) · [All skills](../../README.md)
+<img src="../../assets/flag-us.png" width="21" height="14" alt="US flag"> **English** · <img src="../../assets/flag-tr.png" width="21" height="14" alt="Türk bayrağı"> [Türkçe](../../tr/002-meslekten-simulasyon-oyunu) · [All skills](../../README.md)
 
 **Turn a job you know from the inside into a hands-on simulation game, with Claude doing the programming and you keeping the taste.**
 

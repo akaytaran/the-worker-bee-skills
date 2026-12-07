@@ -2,7 +2,7 @@
 
 # Skill 002 · meslekten-simulasyon-oyunu
 
-[English](../../en/002-profession-sim-game) · **Türkçe** · [Bütün skill'ler](../../README.tr.md)
+<img src="../../assets/flag-us.png" width="21" height="14" alt="US flag"> [English](../../en/002-profession-sim-game) · <img src="../../assets/flag-tr.png" width="21" height="14" alt="Türk bayrağı"> **Türkçe** · [Bütün skill'ler](../../README.tr.md)
 
 **İçinden bildiğin bir mesleği elle oynanan bir simülasyon oyununa çevir: kodu Claude yazar, zevk sende kalır.**
 

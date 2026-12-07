@@ -2,7 +2,7 @@
 
 # The Worker Bee: open skills
 
-**English** · [Türkçe](README.tr.md)
+<img src="assets/flag-us.png" width="21" height="14" alt="US flag"> **English** · <img src="assets/flag-tr.png" width="21" height="14" alt="Türk bayrağı"> [Türkçe](README.tr.md)
 
 [The Worker Bee](https://www.youtube.com/@the-workerbee) is a YouTube channel that looks at ways to earn online and checks them against real numbers. Each video leaves a skill here: the working method for that video's topic, written so you can run it on your own idea with Claude.
 

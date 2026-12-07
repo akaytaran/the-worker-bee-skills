@@ -2,7 +2,7 @@
 
 # Skill 001 · yapay-zeka-dizi-kanali
 
-[English](../../en/001-ai-drama-channel) · **Türkçe** · [Bütün skill'ler](../../README.tr.md)
+<img src="../../assets/flag-us.png" width="21" height="14" alt="US flag"> [English](../../en/001-ai-drama-channel) · <img src="../../assets/flag-tr.png" width="21" height="14" alt="Türk bayrağı"> **Türkçe** · [Bütün skill'ler](../../README.tr.md)
 
 **Yapay zekâ dizi ya da kısa film kanalını ucuz taraftan kur: önce sıradan kanalların ne kazandığına bak, her şeye karar ver, videoya en son para öde.**
 
