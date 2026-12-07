@@ -44,7 +44,7 @@ Then ask for what you want, for example: *"I want to start an AI drama channel. 
 
 Ali Tutku, founder of [Winvestour](https://www.winvestour.com). I build products with a team of AI agents, and The Worker Bee is where I show the working.
 
-Follow along: [YouTube](https://www.youtube.com/@the-workerbee) · [X](https://x.com/the_workerbee) · [Instagram](https://instagram.com/alikaytaran)
+Follow along: [YouTube](https://www.youtube.com/@the-workerbee) · [X](https://x.com/the_workerbee) · [Instagram](https://instagram.com/alikaytaran) · [TikTok](https://www.tiktok.com/@the_workerbee)
 
 ## Licence
 
