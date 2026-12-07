@@ -2,7 +2,7 @@
 
 # Skill 001 · ai-drama-channel
 
-<img src="../../assets/flag-us.png" width="21" height="14" alt="US flag"> **English** · <img src="../../assets/flag-tr.png" width="21" height="14" alt="Türk bayrağı"> [Türkçe](../../tr/001-yapay-zeka-dizi-kanali) · [All skills](../../README.md)
+**English** · [Türkçe](../../tr/001-yapay-zeka-dizi-kanali) · [All skills](../../README.md)
 
 **Prepare an AI drama or short-film channel the cheap way round: check what typical channels earn, decide everything, and only then pay for video.**
 

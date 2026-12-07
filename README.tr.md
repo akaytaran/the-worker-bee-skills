@@ -2,7 +2,7 @@
 
 # The Worker Bee: açık skill'ler
 
-<img src="assets/flag-us.png" width="21" height="14" alt="US flag"> [English](README.md) · <img src="assets/flag-tr.png" width="21" height="14" alt="Türk bayrağı"> **Türkçe**
+[English](README.md) · **Türkçe**
 
 [The Worker Bee](https://www.youtube.com/@the-workerbee), internetten para kazanma yollarına bakan ve bunları gerçek rakamlarla sınayan bir YouTube kanalı. Her video burada bir skill bırakır: o videonun konusunun çalışma yöntemi, Claude ile kendi fikrinde uygulayabileceğin biçimde yazılmış halde.
 
