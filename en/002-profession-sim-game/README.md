@@ -1,3 +1,5 @@
+<img src="../../assets/skill-002-profession-sim-game-cover.png" alt="Skill 002 cover: profession sim game" width="160" align="right">
+
 # Skill 002: profession-sim-game
 
 **English** · [Türkçe](../../tr/002-meslekten-simulasyon-oyunu)

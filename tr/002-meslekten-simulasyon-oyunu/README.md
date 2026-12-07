@@ -1,3 +1,5 @@
+<img src="../../assets/skill-002-profession-sim-game-cover-tr.png" alt="Skill 002 kapağı: meslek simülasyonu" width="160" align="right">
+
 # Skill 002: meslekten-simulasyon-oyunu
 
 [English](../../en/002-profession-sim-game) · **Türkçe**

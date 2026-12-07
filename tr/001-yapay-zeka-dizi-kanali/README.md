@@ -1,3 +1,5 @@
+<img src="../../assets/skill-001-ai-drama-channel-cover-tr.png" alt="Skill 001 kapağı: yapay zekâ dizi kanalı" width="160" align="right">
+
 # Skill 001: yapay-zeka-dizi-kanali
 
 [English](../../en/001-ai-drama-channel) · **Türkçe**

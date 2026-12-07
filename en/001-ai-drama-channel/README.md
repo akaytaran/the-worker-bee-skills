@@ -1,3 +1,5 @@
+<img src="../../assets/skill-001-ai-drama-channel-cover.png" alt="Skill 001 cover: AI drama channel" width="160" align="right">
+
 # Skill 001: ai-drama-channel
 
 **English** · [Türkçe](../../tr/001-yapay-zeka-dizi-kanali)

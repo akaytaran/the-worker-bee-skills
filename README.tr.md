@@ -14,10 +14,10 @@ Skill'ler ücretsiz ve açık kaynaktır. Yalnızca yöntem içerirler; kanalın
 
 <a href="tr/001-yapay-zeka-dizi-kanali"><img src="assets/skill-001-ai-drama-channel-tr.jpg" alt="Skill 001: yapay zekâ dizi kanalı, gerçeklik kontrolünden yayına altı aşama" width="100%"></a>
 
-| # | Skill | Ne yapar | Dil |
-|---|---|---|---|
-| 002 | **meslekten-simulasyon-oyunu** | İçinden bildiğin bir mesleği Claude ve Unity ile birinci şahıs, elle oynanan bir simülasyon oyununa çevirir: ölçüt oyun, söyleşi ve tasarım belgesi, ilkeler, testli ve oynanabilir aşamalarla yapım, varlık lisans tablosu, demo ve mağaza sayfası kontrol listesi | [Türkçe](tr/002-meslekten-simulasyon-oyunu) · [English](en/002-profession-sim-game) |
-| 001 | **yapay-zeka-dizi-kanali** | Yapay zekâ dizi ya da kısa film kanalını hazırlar: önce sıradan kanalların ne kazandığını kontrol eder, sonra hiçbir video üretilmeden dizi kitabını, referans setini ve fiyatlanmış çekim listesini kurar; yayın ve politika kontrol listesiyle biter | [Türkçe](tr/001-yapay-zeka-dizi-kanali) · [English](en/001-ai-drama-channel) |
+| | # | Skill | Ne yapar | Dil |
+|---|---|---|---|---|
+| <img src="assets/skill-002-profession-sim-game-cover-tr.png" alt="Skill 002 kapağı: meslek simülasyonu" width="96"> | 002 | **meslekten-simulasyon-oyunu** | İçinden bildiğin bir mesleği Claude ve Unity ile birinci şahıs, elle oynanan bir simülasyon oyununa çevirir: ölçüt oyun, söyleşi ve tasarım belgesi, ilkeler, testli ve oynanabilir aşamalarla yapım, varlık lisans tablosu, demo ve mağaza sayfası kontrol listesi | [Türkçe](tr/002-meslekten-simulasyon-oyunu) · [English](en/002-profession-sim-game) |
+| <img src="assets/skill-001-ai-drama-channel-cover-tr.png" alt="Skill 001 kapağı: yapay zekâ dizi kanalı" width="96"> | 001 | **yapay-zeka-dizi-kanali** | Yapay zekâ dizi ya da kısa film kanalını hazırlar: önce sıradan kanalların ne kazandığını kontrol eder, sonra hiçbir video üretilmeden dizi kitabını, referans setini ve fiyatlanmış çekim listesini kurar; yayın ve politika kontrol listesiyle biter | [Türkçe](tr/001-yapay-zeka-dizi-kanali) · [English](en/001-ai-drama-channel) |
 
 ### Skill 002'nin videosu
 
