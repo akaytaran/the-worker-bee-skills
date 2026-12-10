@@ -44,7 +44,7 @@ Prepares an AI drama or short-film channel: checks what typical channels earn, t
 
 <a href="https://youtu.be/rOw-Ha5F_qk"><img src="assets/video-003-cover.jpg" alt="Watch on YouTube: GTA 6 Is Keeping a File on You. Think Twice Before You Rob." width="480"></a>
 
-▶ [**GTA 6 Is Keeping a File on You. Think Twice Before You Rob.**](https://www.youtube.com/@the-workerbee) on [The Worker Bee](https://www.youtube.com/@the-workerbee). The video shows what the policy says; the skill reads any policy for you.
+▶ [**GTA 6 Is Keeping a File on You. Think Twice Before You Rob.**](https://youtu.be/rOw-Ha5F_qk) on [The Worker Bee](https://www.youtube.com/@the-workerbee). The video shows what the policy says; the skill reads any policy for you.
 
 ### The video behind skill 002
 
