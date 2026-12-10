@@ -10,9 +10,19 @@ The skills are free and open source. They contain methods only; the channel's ow
 
 ## Skills
 
+<a href="en/003-privacy-policy-reader"><img src="assets/skill-003-comic-strip.jpg" alt="Skill 003 comic strip: reading the privacy policy behind the Accept button" width="100%"></a>
+
 <a href="en/002-profession-sim-game"><img src="assets/skill-002-comic-strip.jpg" alt="Skill 002 comic strip: turning a newspaper job into a game" width="100%"></a>
 
 <a href="en/001-ai-drama-channel"><img src="assets/skill-001-comic-strip.jpg" alt="Skill 001 comic strip: checking 134 AI drama channels before spending a cent" width="100%"></a>
+
+<a href="en/003-privacy-policy-reader"><img src="assets/skill-003-privacy-policy-reader-cover.png" alt="Skill 003 cover: privacy policy reader" width="150" align="left"></a>
+
+**003 · privacy-policy-reader**<br>
+Reads the privacy policy and terms of any game, app or service and turns them into a one-page report: what is collected, who receives it, what you agreed to, which rumors hold up against the document, and the opt-outs that actually exist<br>
+[English](en/003-privacy-policy-reader) · [Türkçe](tr/003-gizlilik-politikasi-okuyucu)
+
+<br clear="left">
 
 <a href="en/002-profession-sim-game"><img src="assets/skill-002-profession-sim-game-cover.png" alt="Skill 002 cover: profession sim game" width="150" align="left"></a>
 
@@ -29,6 +39,12 @@ Prepares an AI drama or short-film channel: checks what typical channels earn, t
 [English](en/001-ai-drama-channel) · [Türkçe](tr/001-yapay-zeka-dizi-kanali)
 
 <br clear="left">
+
+### The video behind skill 003
+
+<a href="https://www.youtube.com/@the-workerbee"><img src="assets/video-003-cover.jpg" alt="Watch on YouTube: GTA 6 Is Keeping a File on You. Think Twice Before You Rob." width="480"></a>
+
+▶ [**GTA 6 Is Keeping a File on You. Think Twice Before You Rob.**](https://www.youtube.com/@the-workerbee) on [The Worker Bee](https://www.youtube.com/@the-workerbee). The video shows what the policy says; the skill reads any policy for you.
 
 ### The video behind skill 002
 
@@ -49,7 +65,7 @@ Skills live under a language folder (`en/`, `tr/`). Each skill folder is self-co
 - **Claude apps:** zip the folder and add it as a skill in your settings, or open `SKILL.md` and paste it into a conversation.
 - **Claude Code:** copy the folder into your project's `.claude/skills/` directory.
 
-Then ask for what you want, for example: *"I want to start an AI drama channel. Run the reality check first."*
+Then ask for what you want, for example: *"I want to start an AI drama channel. Run the reality check first."* or *"What did I agree to when I clicked Accept in GTA 6?"*
 
 ## Who is behind this
 

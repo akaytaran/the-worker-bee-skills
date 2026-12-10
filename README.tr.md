@@ -10,9 +10,19 @@ Skill'ler ücretsiz ve açık kaynaktır. Yalnızca yöntem içerirler; kanalın
 
 ## Skill'ler
 
+<a href="tr/003-gizlilik-politikasi-okuyucu"><img src="assets/skill-003-comic-strip-tr.jpg" alt="Skill 003 çizgi roman şeridi: Kabul et düğmesinin arkasındaki gizlilik politikasını okumak" width="100%"></a>
+
 <a href="tr/002-meslekten-simulasyon-oyunu"><img src="assets/skill-002-comic-strip-tr.jpg" alt="Skill 002 çizgi roman şeridi: gazetecilik mesleğini oyuna çevirmek" width="100%"></a>
 
 <a href="tr/001-yapay-zeka-dizi-kanali"><img src="assets/skill-001-comic-strip-tr.jpg" alt="Skill 001 çizgi roman şeridi: tek kuruş harcamadan önce 134 kanala bakmak" width="100%"></a>
+
+<a href="tr/003-gizlilik-politikasi-okuyucu"><img src="assets/skill-003-privacy-policy-reader-cover-tr.png" alt="Skill 003 kapağı: gizlilik politikası okuyucu" width="150" align="left"></a>
+
+**003 · gizlilik-politikasi-okuyucu**<br>
+Herhangi bir oyunun, uygulamanın ya da hizmetin gizlilik politikasını ve kullanım şartlarını okur, tek sayfalık bir rapora çevirir: ne toplanıyor, kime gidiyor, neyi kabul ettin, hangi söylentiler belgeye karşı ayakta kalıyor ve gerçekten var olan vazgeçme yolları<br>
+[Türkçe](tr/003-gizlilik-politikasi-okuyucu) · [English](en/003-privacy-policy-reader)
+
+<br clear="left">
 
 <a href="tr/002-meslekten-simulasyon-oyunu"><img src="assets/skill-002-profession-sim-game-cover-tr.png" alt="Skill 002 kapağı: meslek simülasyonu" width="150" align="left"></a>
 
@@ -29,6 +39,12 @@ Yapay zekâ dizi ya da kısa film kanalını hazırlar: önce sıradan kanallar�
 [Türkçe](tr/001-yapay-zeka-dizi-kanali) · [English](en/001-ai-drama-channel)
 
 <br clear="left">
+
+### Skill 003'ün videosu
+
+<a href="https://www.youtube.com/@the-workerbee"><img src="assets/video-003-cover-tr.jpg" alt="YouTube'da izle: GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün." width="480"></a>
+
+▶ [**GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün.**](https://www.youtube.com/@the-workerbee), [The Worker Bee](https://www.youtube.com/@the-workerbee) kanalında (Türkçe altyazı seçilebilir). Video politikanın ne dediğini gösterir; skill her politikayı senin yerine okur.
 
 ### Skill 002'nin videosu
 
