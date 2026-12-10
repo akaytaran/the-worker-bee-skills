@@ -50,9 +50,9 @@ Claude [`SKILL.md`](SKILL.md) dosyasını ve [`references/`](references) klasör
 
 ## Videodan
 
-<a href="https://www.youtube.com/@the-workerbee"><img src="../../assets/video-003-cover-tr.jpg" alt="YouTube'da izle: GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün." width="420" align="left"></a>
+<a href="https://youtu.be/rOw-Ha5F_qk"><img src="../../assets/video-003-cover-tr.jpg" alt="YouTube'da izle: GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün." width="420" align="left"></a>
 
-▶ **[GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün.](https://www.youtube.com/@the-workerbee)** (Türkçe altyazı seçilebilir)
+▶ **[GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün.](https://youtu.be/rOw-Ha5F_qk)** (Türkçe altyazı seçilebilir)
 
 Irak GTA 6'yı yasakladı, viral bir "Lens" sızıntısı da oyunun oyuncularının profilini çıkardığını iddia etti. Sızıntıyı doğrulayamadım; ben de herkesin "Kabul et"e bastığı politikayı okudum. Politika kendi başına yeterince şey söylüyor.
 

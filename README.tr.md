@@ -42,7 +42,7 @@ Yapay zekâ dizi ya da kısa film kanalını hazırlar: önce sıradan kanallar�
 
 ### Skill 003'ün videosu
 
-<a href="https://www.youtube.com/@the-workerbee"><img src="assets/video-003-cover-tr.jpg" alt="YouTube'da izle: GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün." width="480"></a>
+<a href="https://youtu.be/rOw-Ha5F_qk"><img src="assets/video-003-cover-tr.jpg" alt="YouTube'da izle: GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün." width="480"></a>
 
 ▶ [**GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün.**](https://www.youtube.com/@the-workerbee), [The Worker Bee](https://www.youtube.com/@the-workerbee) kanalında (Türkçe altyazı seçilebilir). Video politikanın ne dediğini gösterir; skill her politikayı senin yerine okur.
 

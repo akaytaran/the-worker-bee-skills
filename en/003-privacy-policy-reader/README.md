@@ -50,9 +50,9 @@ Claude reads [`SKILL.md`](SKILL.md) and the files in [`references/`](references)
 
 ## From the video
 
-<a href="https://www.youtube.com/@the-workerbee"><img src="../../assets/video-003-cover.jpg" alt="Watch on YouTube: GTA 6 Is Keeping a File on You. Think Twice Before You Rob." width="420" align="left"></a>
+<a href="https://youtu.be/rOw-Ha5F_qk"><img src="../../assets/video-003-cover.jpg" alt="Watch on YouTube: GTA 6 Is Keeping a File on You. Think Twice Before You Rob." width="420" align="left"></a>
 
-▶ **[GTA 6 Is Keeping a File on You. Think Twice Before You Rob.](https://www.youtube.com/@the-workerbee)**
+▶ **[GTA 6 Is Keeping a File on You. Think Twice Before You Rob.](https://youtu.be/rOw-Ha5F_qk)**
 
 Iraq banned GTA 6 and a viral "Lens" leak claimed the game profiles its players. I couldn't verify the leak, so I read the policy everyone clicked Accept on. It says plenty on its own.
 
