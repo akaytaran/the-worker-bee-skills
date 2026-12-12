@@ -10,11 +10,21 @@ The skills are free and open source. They contain methods only; the channel's ow
 
 ## Skills
 
+<a href="en/004-who-gets-paid"><img src="assets/skill-004-comic-strip.jpg" alt="Skill 004 comic strip: who really gets paid behind make money with AI videos" width="100%"></a>
+
 <a href="en/003-privacy-policy-reader"><img src="assets/skill-003-comic-strip.jpg" alt="Skill 003 comic strip: reading the privacy policy behind the Accept button" width="100%"></a>
 
 <a href="en/002-profession-sim-game"><img src="assets/skill-002-comic-strip.jpg" alt="Skill 002 comic strip: turning a newspaper job into a game" width="100%"></a>
 
 <a href="en/001-ai-drama-channel"><img src="assets/skill-001-comic-strip.jpg" alt="Skill 001 comic strip: checking 134 AI drama channels before spending a cent" width="100%"></a>
+
+<a href="en/004-who-gets-paid"><img src="assets/skill-004-who-gets-paid-cover.png" alt="Skill 004 cover: who gets paid" width="150" align="left"></a>
+
+**004 · who-gets-paid**<br>
+Checks a "make money with X" video, or a whole niche, before you buy what it sells: reads every description and link, counts the share of views on videos that sell something, follows one dollar through the affiliate program, and puts what the experiments made next to what the storytellers claim<br>
+[English](en/004-who-gets-paid) · [Türkçe](tr/004-asil-kim-kazaniyor)
+
+<br clear="left">
 
 <a href="en/003-privacy-policy-reader"><img src="assets/skill-003-privacy-policy-reader-cover.png" alt="Skill 003 cover: privacy policy reader" width="150" align="left"></a>
 
@@ -39,6 +49,12 @@ Prepares an AI drama or short-film channel: checks what typical channels earn, t
 [English](en/001-ai-drama-channel) · [Türkçe](tr/001-yapay-zeka-dizi-kanali)
 
 <br clear="left">
+
+### The video behind skill 004
+
+<a href="https://youtu.be/xFFM8-mjk_Y"><img src="assets/video-004-cover.jpg" alt="Watch on YouTube: Make Money With AI Videos: Who's Really Making the Money?" width="480"></a>
+
+▶ [**"Make Money With AI" Videos: Who's Really Making the Money?**](https://youtu.be/xFFM8-mjk_Y) on [The Worker Bee](https://www.youtube.com/@the-workerbee). The video follows one dollar; the skill runs the same check on any video or niche.
 
 ### The video behind skill 003
 

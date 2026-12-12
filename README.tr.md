@@ -10,11 +10,21 @@ Skill'ler ücretsiz ve açık kaynaktır. Yalnızca yöntem içerirler; kanalın
 
 ## Skill'ler
 
+<a href="tr/004-asil-kim-kazaniyor"><img src="assets/skill-004-comic-strip-tr.jpg" alt="Skill 004 çizgi roman şeridi: yapay zekâyla para kazan videolarında asıl kim kazanıyor" width="100%"></a>
+
 <a href="tr/003-gizlilik-politikasi-okuyucu"><img src="assets/skill-003-comic-strip-tr.jpg" alt="Skill 003 çizgi roman şeridi: Kabul et düğmesinin arkasındaki gizlilik politikasını okumak" width="100%"></a>
 
 <a href="tr/002-meslekten-simulasyon-oyunu"><img src="assets/skill-002-comic-strip-tr.jpg" alt="Skill 002 çizgi roman şeridi: gazetecilik mesleğini oyuna çevirmek" width="100%"></a>
 
 <a href="tr/001-yapay-zeka-dizi-kanali"><img src="assets/skill-001-comic-strip-tr.jpg" alt="Skill 001 çizgi roman şeridi: tek kuruş harcamadan önce 134 kanala bakmak" width="100%"></a>
+
+<a href="tr/004-asil-kim-kazaniyor"><img src="assets/skill-004-who-gets-paid-cover-tr.png" alt="Skill 004 kapağı: asıl kim kazanıyor" width="150" align="left"></a>
+
+**004 · asil-kim-kazaniyor**<br>
+Bir "X ile para kazan" videosunu ya da bütün bir nişi, sattığını almadan önce kontrol eder: her açıklamayı ve linki okur, bir şey satan videoların izlenme payını sayar, bir doları satış ortaklığı programı boyunca takip eder ve denemelerin kazandığını anlatanların beyanlarının yanına koyar<br>
+[Türkçe](tr/004-asil-kim-kazaniyor) · [English](en/004-who-gets-paid)
+
+<br clear="left">
 
 <a href="tr/003-gizlilik-politikasi-okuyucu"><img src="assets/skill-003-privacy-policy-reader-cover-tr.png" alt="Skill 003 kapağı: gizlilik politikası okuyucu" width="150" align="left"></a>
 
@@ -39,6 +49,12 @@ Yapay zekâ dizi ya da kısa film kanalını hazırlar: önce sıradan kanallar�
 [Türkçe](tr/001-yapay-zeka-dizi-kanali) · [English](en/001-ai-drama-channel)
 
 <br clear="left">
+
+### Skill 004'ün videosu
+
+<a href="https://youtu.be/xFFM8-mjk_Y"><img src="assets/video-004-cover-tr.jpg" alt="YouTube'da izle: Yapay zekâyla para kazan videoları: Asıl para kazanan kim?" width="480"></a>
+
+▶ [**"Yapay zekâyla para kazan" videoları: Asıl para kazanan kim?**](https://youtu.be/xFFM8-mjk_Y), [The Worker Bee](https://www.youtube.com/@the-workerbee) kanalında. Video bir doların peşinden gidiyor; skill aynı kontrolü herhangi bir videoda ya da nişte yapıyor.
 
 ### Skill 003'ün videosu
 
