@@ -28,6 +28,10 @@ Jürinin ya da bir oyuncunun oylamadan önce oyunu bitirmeye vakti olup olmadı�
 
 <br clear="left">
 
+<a href="https://youtu.be/XTFkceYXaMA"><img src="assets/video-005-cover-tr.jpg" alt="Jüri GTA 6’yı Ne Ara Oynadı?" width="480"></a>
+
+▶ [**Jüri GTA 6’yı Ne Ara Oynadı?**](https://youtu.be/XTFkceYXaMA)
+
 <a href="tr/004-asil-kim-kazaniyor"><img src="assets/skill-004-who-gets-paid-cover-tr.png" alt="Skill 004 kapağı: asıl kim kazanıyor" width="150" align="left"></a>
 
 **004 · asil-kim-kazaniyor**<br>

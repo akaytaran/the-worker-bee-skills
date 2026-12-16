@@ -4,6 +4,8 @@
 
 [English](../../en/005-award-timeline) · [Tüm rehberler](../../README.tr.md)
 
+▶ [**Jüri GTA 6’yı Ne Ara Oynadı?**](https://youtu.be/XTFkceYXaMA)
+
 Jürinin ya da bir oyuncunun oylamadan önce oyunu bitirmeye vakti olup olmadığını incele. Adaylık, çıkış, uygunluk, jüri ve halk oylaması tarihlerini ayrı ayrı kontrol et.
 
 <br clear="right">

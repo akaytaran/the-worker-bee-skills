@@ -4,6 +4,8 @@
 
 [Türkçe](../../tr/005-odul-takvimi) · [All skills](../../README.md)
 
+▶ [**When Did the Jury Play GTA 6?**](https://youtu.be/XTFkceYXaMA)
+
 Check whether a jury or a player had time to finish a game before voting. Separate nomination dates, release, eligibility, jury deadlines and public voting.
 
 <br clear="right">

@@ -28,6 +28,10 @@ Check whether a jury or a player had time to finish a game before voting. Separa
 
 <br clear="left">
 
+<a href="https://youtu.be/XTFkceYXaMA"><img src="assets/video-005-cover.jpg" alt="When Did the Jury Play GTA 6?" width="480"></a>
+
+▶ [**When Did the Jury Play GTA 6?**](https://youtu.be/XTFkceYXaMA)
+
 <a href="en/004-who-gets-paid"><img src="assets/skill-004-who-gets-paid-cover.png" alt="Skill 004 cover: who gets paid" width="150" align="left"></a>
 
 **004 · who-gets-paid**<br>
