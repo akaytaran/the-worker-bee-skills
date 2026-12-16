@@ -10,6 +10,8 @@ Skill'ler ücretsiz ve açık kaynaktır. Yalnızca yöntem içerirler; kanalın
 
 ## Skill'ler
 
+<a href="tr/005-odul-takvimi"><img src="assets/skill-005-comic-strip-tr.jpg" alt="Oy vermek için kaç gün vardı?" width="100%"></a>
+
 <a href="tr/004-asil-kim-kazaniyor"><img src="assets/skill-004-comic-strip-tr.jpg" alt="Skill 004 çizgi roman şeridi: yapay zekâyla para kazan videolarında asıl kim kazanıyor" width="100%"></a>
 
 <a href="tr/003-gizlilik-politikasi-okuyucu"><img src="assets/skill-003-comic-strip-tr.jpg" alt="Skill 003 çizgi roman şeridi: Kabul et düğmesinin arkasındaki gizlilik politikasını okumak" width="100%"></a>
@@ -17,6 +19,14 @@ Skill'ler ücretsiz ve açık kaynaktır. Yalnızca yöntem içerirler; kanalın
 <a href="tr/002-meslekten-simulasyon-oyunu"><img src="assets/skill-002-comic-strip-tr.jpg" alt="Skill 002 çizgi roman şeridi: gazetecilik mesleğini oyuna çevirmek" width="100%"></a>
 
 <a href="tr/001-yapay-zeka-dizi-kanali"><img src="assets/skill-001-comic-strip-tr.jpg" alt="Skill 001 çizgi roman şeridi: tek kuruş harcamadan önce 134 kanala bakmak" width="100%"></a>
+
+<a href="tr/005-odul-takvimi"><img src="assets/skill-005-award-timeline-cover-tr.png" alt="005 · odul-takvimi" width="150" align="left"></a>
+
+**005 · odul-takvimi**<br>
+Jürinin ya da bir oyuncunun oylamadan önce oyunu bitirmeye vakti olup olmadığını incele. Adaylık, çıkış, uygunluk, jüri ve halk oylaması tarihlerini ayrı ayrı kontrol et.<br>
+[Türkçe](tr/005-odul-takvimi) · [English](en/005-award-timeline)
+
+<br clear="left">
 
 <a href="tr/004-asil-kim-kazaniyor"><img src="assets/skill-004-who-gets-paid-cover-tr.png" alt="Skill 004 kapağı: asıl kim kazanıyor" width="150" align="left"></a>
 

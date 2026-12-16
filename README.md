@@ -10,6 +10,8 @@ The skills are free and open source. They contain methods only; the channel's ow
 
 ## Skills
 
+<a href="en/005-award-timeline"><img src="assets/skill-005-comic-strip.jpg" alt="How much time did voters have?" width="100%"></a>
+
 <a href="en/004-who-gets-paid"><img src="assets/skill-004-comic-strip.jpg" alt="Skill 004 comic strip: who really gets paid behind make money with AI videos" width="100%"></a>
 
 <a href="en/003-privacy-policy-reader"><img src="assets/skill-003-comic-strip.jpg" alt="Skill 003 comic strip: reading the privacy policy behind the Accept button" width="100%"></a>
@@ -17,6 +19,14 @@ The skills are free and open source. They contain methods only; the channel's ow
 <a href="en/002-profession-sim-game"><img src="assets/skill-002-comic-strip.jpg" alt="Skill 002 comic strip: turning a newspaper job into a game" width="100%"></a>
 
 <a href="en/001-ai-drama-channel"><img src="assets/skill-001-comic-strip.jpg" alt="Skill 001 comic strip: checking 134 AI drama channels before spending a cent" width="100%"></a>
+
+<a href="en/005-award-timeline"><img src="assets/skill-005-award-timeline-cover.png" alt="005 · award-timeline" width="150" align="left"></a>
+
+**005 · award-timeline**<br>
+Check whether a jury or a player had time to finish a game before voting. Separate nomination dates, release, eligibility, jury deadlines and public voting.<br>
+[English](en/005-award-timeline) · [Türkçe](tr/005-odul-takvimi)
+
+<br clear="left">
 
 <a href="en/004-who-gets-paid"><img src="assets/skill-004-who-gets-paid-cover.png" alt="Skill 004 cover: who gets paid" width="150" align="left"></a>
 

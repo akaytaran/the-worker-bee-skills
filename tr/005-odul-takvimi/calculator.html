@@ -1,0 +1,15 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>odul-takvimi</title>
+<style>*{box-sizing:border-box}body{background:#161620;color:#fff8ea;font:18px system-ui;margin:6vh auto;max-width:580px;padding:18px}h1{line-height:1.1}small{color:#ffc20e;font-weight:800}label{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #454552}input{width:45%;font:inherit;border:0;border-radius:7px;padding:9px;background:#fff8ea;color:#15151c}output{display:block;background:#ffc20e;color:#15151c;font-size:1.35rem;font-weight:bold;padding:20px;border-radius:10px;margin:24px 0}p{line-height:1.5}</style>
+<main><small>THE WORKER BEE / 005</small><h1>Kaç akşamın var?</h1><form><label>İlk akşam<input required type="date" value="2026-11-19"></label><label>Oylamanın son günü (hariç)<input required type="date" value="2026-12-09"></label><label>Kaçırılan akşam<input required type="number" min="0" step="1" value="0"></label><label>Akşam başına saat<input required type="number" min="0" max="24" step="0.25" value="3"></label><label>Hikâye süresi (saat)<input required type="number" step="0.25" min="0.25" value="60"></label></form>
+<output aria-live="polite"></output><p>İki tarih için aynı saat dilimini kullan. İlk akşam sayılır, son gün boş bırakılır. Sonuç, seçtiğin varsayımlara göre değişir.</p></main>
+<script>
+const form=document.querySelector('form'),out=document.querySelector('output')
+function update(){
+ const [start,end,miss,daily,goal]=Array.from(form.elements,e=>e.valueAsNumber)
+ const nights=(end-start)/86400000-miss,h=nights*daily
+ if(!form.checkValidity()||nights<0||!(goal>0)){out.textContent='Tarihleri ve değerleri kontrol et.';return}
+ out.textContent=nights+' akşam × '+daily+' = '+h+' saat · '+(h===goal?'Tam yetiyor':Math.abs(h-goal)+(h>goal?' saat artıyor':' saat eksik'))
+}
+form.oninput=update
+update()
+</script></html>
